@@ -1,2 +1,2 @@
-# sarah-goward-personal-website
+# personal-website
 A personal website. 
